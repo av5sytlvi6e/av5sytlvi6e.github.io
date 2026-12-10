@@ -1,0 +1,1047 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>萱萱影院_私人影咖点播影院_城市观影新去处</title>
+<meta name="description" content="萱萱影院是面向城市年轻人的点播影院品牌，提供包间观影、高清片库、主题影厅与会员权益，了解萱萱影院排片、门店环境与观影攻略。">
+<meta name="keywords" content="萱萱影院,点播影院,私人影咖,包间观影,主题影厅">
+<meta name="author" content="萱萱影院">
+<meta name="theme-color" content="#12213f">
+<link rel="canonical" href="https://www.xuanxuanyingyuan.example/">
+<meta property="og:title" content="萱萱影院_私人影咖点播影院_城市观影新去处">
+<meta property="og:description" content="萱萱影院点播影院品牌站：包间观影、主题影厅、会员权益与观影攻略，一起在萱萱影院遇见好电影。">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="zh_CN">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "MovieTheater",
+  "name": "萱萱影院",
+  "alternateName": "萱萱点播影院",
+  "description": "萱萱影院是点播影院品牌，提供私密包间、主题影厅、高清片库点播与会员服务。",
+  "url": "https://www.xuanxuanyingyuan.example/",
+  "image": "https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=1200&q=70",
+  "priceRange": "¥¥",
+  "address": {
+    "@type": "PostalAddress",
+    "addressCountry": "CN",
+    "addressRegion": "浙江",
+    "addressLocality": "杭州",
+    "streetAddress": "文澜路 88 号观影中心 3 层",
+    "postalCode": "310000"
+  },
+  "telephone": "+86-000-0000-0000",
+  "openingHours": "Mo-Su 10:00-24:00",
+  "sameAs": ["https://www.xuanxuanyingyuan.example/about"]
+}
+</script>
+<style>
+  :root{
+    --ink:#12213f;
+    --ink-soft:#2c3d63;
+    --brand:#3b5bd9;
+    --brand-deep:#233a9e;
+    --accent:#e6b53c;
+    --accent-soft:#f7e3ad;
+    --bg:#f4f6fb;
+    --card:#ffffff;
+    --line:#dbe1ef;
+    --muted:#5c6880;
+    --ok:#1f8a5b;
+    --radius:16px;
+    --shadow:0 10px 30px rgba(18,33,63,.10);
+    --maxw:1180px;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0;
+    font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+    color:var(--ink);
+    background:var(--bg);
+    line-height:1.75;
+    font-size:16px;
+    -webkit-font-smoothing:antialiased;
+  }
+  img{max-width:100%;height:auto;display:block}
+  a{color:var(--brand-deep);text-decoration:none}
+  a:hover{text-decoration:underline}
+  h1,h2,h3,h4{line-height:1.35;margin:0 0 .6em;color:var(--ink)}
+  h1{font-size:clamp(1.7rem,4vw,2.6rem);letter-spacing:.02em}
+  h2{font-size:clamp(1.35rem,2.6vw,1.9rem)}
+  h3{font-size:clamp(1.08rem,1.8vw,1.28rem)}
+  p{margin:0 0 1em}
+  .wrap{width:min(100% - 2.2rem,var(--maxw));margin-inline:auto}
+  .skip{position:absolute;left:-999px;top:0;background:var(--accent);color:var(--ink);padding:.6rem 1rem;z-index:99}
+  .skip:focus{left:1rem;top:1rem}
+  :focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px}
+
+  /* header */
+  .site-header{
+    position:sticky;top:0;z-index:50;
+    background:rgba(255,255,255,.92);
+    backdrop-filter:saturate(160%) blur(10px);
+    border-bottom:1px solid var(--line);
+  }
+  .header-inner{display:flex;align-items:center;gap:1rem;padding:.7rem 0;flex-wrap:wrap}
+  .logo{
+    display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.18rem;letter-spacing:.04em;
+    color:var(--ink);text-decoration:none;
+  }
+  .logo:hover{text-decoration:none}
+  .logo-mark{
+    width:36px;height:36px;border-radius:10px;flex:0 0 auto;
+    background:linear-gradient(140deg,var(--brand),var(--brand-deep) 60%,var(--accent));
+    display:grid;place-items:center;color:#fff;font-size:.9rem;font-weight:800;
+  }
+  .logo small{display:block;font-size:.62rem;font-weight:600;color:var(--muted);letter-spacing:.22em}
+  .nav{margin-left:auto}
+  .nav ul{display:flex;gap:.2rem;list-style:none;margin:0;padding:0;flex-wrap:wrap}
+  .nav a{
+    display:block;padding:.45rem .7rem;border-radius:9px;color:var(--ink-soft);font-size:.94rem;
+    transition:background .2s,color .2s;
+  }
+  .nav a:hover{background:#eaf0ff;color:var(--brand-deep);text-decoration:none}
+  .nav a.is-active{background:var(--brand);color:#fff}
+  .nav-toggle{
+    display:none;margin-left:auto;border:1px solid var(--line);background:#fff;color:var(--ink);
+    border-radius:10px;padding:.45rem .8rem;font-size:.9rem;cursor:pointer;
+  }
+  .nav-toggle:hover{background:#eaf0ff}
+  .search-mini{display:flex;gap:.4rem;align-items:center}
+  .search-mini input{
+    border:1px solid var(--line);border-radius:10px;padding:.45rem .7rem;font-size:.9rem;
+    width:11rem;background:#fff;color:var(--ink);
+  }
+  .search-mini button{
+    border:0;border-radius:10px;background:var(--brand);color:#fff;padding:.5rem .8rem;
+    font-size:.88rem;cursor:pointer;transition:background .2s,transform .15s;
+  }
+  .search-mini button:hover{background:var(--brand-deep)}
+  .search-mini button:active{transform:scale(.96)}
+  .filter-hint{width:100%;font-size:.84rem;color:var(--brand-deep);margin:.1rem 0 0;display:none}
+  .filter-hint.show{display:block}
+  .filter-hint em{font-style:normal;background:var(--accent-soft);padding:0 .25rem;border-radius:4px}
+
+  /* hero */
+  .hero{
+    position:relative;color:#fff;overflow:hidden;
+    background:
+      radial-gradient(1100px 420px at 82% -10%,rgba(230,181,60,.35),transparent 60%),
+      linear-gradient(135deg,#12213f 0%,#233a9e 60%,#3b5bd9 100%);
+  }
+  .hero::after{
+    content:"";position:absolute;inset:auto -10% -40% -10%;height:60%;
+    background:radial-gradient(closest-side,rgba(255,255,255,.16),transparent);
+    pointer-events:none;
+  }
+  .hero-inner{
+    display:grid;grid-template-columns:1.15fr .85fr;gap:2.2rem;align-items:center;
+    padding:clamp(2rem,5vw,4rem) 0;
+  }
+  .eyebrow{
+    display:inline-flex;align-items:center;gap:.5rem;font-size:.8rem;letter-spacing:.16em;
+    text-transform:uppercase;color:var(--accent-soft);border:1px solid rgba(255,255,255,.35);
+    padding:.3rem .8rem;border-radius:999px;margin-bottom:1rem;
+  }
+  .hero h1{color:#fff;text-shadow:0 2px 18px rgba(0,0,0,.25)}
+  .hero p.lead{font-size:clamp(1rem,1.6vw,1.12rem);color:#e5ebff;max-width:34em}
+  .hero-actions{display:flex;gap:.8rem;flex-wrap:wrap;margin-top:1.4rem}
+  .btn{
+    display:inline-block;border:0;cursor:pointer;font:inherit;font-weight:600;
+    padding:.72rem 1.4rem;border-radius:12px;transition:transform .15s,box-shadow .2s,background .2s;
+  }
+  .btn:hover{text-decoration:none;transform:translateY(-2px)}
+  .btn:active{transform:translateY(0) scale(.98)}
+  .btn-primary{background:var(--accent);color:#23306b;box-shadow:0 8px 22px rgba(230,181,60,.32)}
+  .btn-primary:hover{background:#f0c65c}
+  .btn-ghost{background:rgba(255,255,255,.12);color:#fff;border:1px solid rgba(255,255,255,.45)}
+  .btn-ghost:hover{background:rgba(255,255,255,.22)}
+  .hero-figure{position:relative}
+  .hero-figure img{
+    border-radius:20px;box-shadow:0 24px 60px rgba(0,0,0,.4);border:1px solid rgba(255,255,255,.25);
+  }
+  .hero-badge{
+    position:absolute;left:-.6rem;bottom:-1rem;background:#fff;color:var(--ink);border-radius:14px;
+    padding:.7rem .95rem;box-shadow:var(--shadow);font-size:.85rem;line-height:1.5;
+  }
+  .hero-badge strong{display:block;font-size:1.15rem;color:var(--brand-deep)}
+  .hero-stats{
+    display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;
+    border-top:1px solid rgba(255,255,255,.22);padding-top:1.4rem;margin-top:2rem;
+  }
+  .hero-stats b{display:block;font-size:clamp(1.2rem,2.4vw,1.6rem);color:var(--accent-soft)}
+  .hero-stats span{font-size:.85rem;color:#cfd9f7}
+
+  /* sections */
+  section{padding:clamp(2.6rem,5vw,4.2rem) 0}
+  .section-head{max-width:46rem;margin-bottom:2rem}
+  .section-head .kicker{
+    display:inline-block;font-size:.78rem;letter-spacing:.18em;color:var(--brand-deep);
+    background:#e7ecff;padding:.25rem .7rem;border-radius:999px;margin-bottom:.7rem;font-weight:700;
+  }
+  .section-head p{color:var(--muted)}
+  .alt{background:#fff;border-block:1px solid var(--line)}
+
+  .grid{display:grid;gap:1.3rem}
+  .grid-3{grid-template-columns:repeat(3,1fr)}
+  .grid-2{grid-template-columns:repeat(2,1fr)}
+  .grid-4{grid-template-columns:repeat(4,1fr)}
+
+  .card{
+    background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+    padding:1.4rem;box-shadow:0 2px 6px rgba(18,33,63,.04);
+    transition:transform .22s,box-shadow .22s,border-color .22s;
+  }
+  .card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#c3cff0}
+  .card h3{margin-bottom:.45rem}
+  .card p{color:var(--muted);margin-bottom:.6rem;font-size:.96rem}
+  .tag{
+    display:inline-block;font-size:.75rem;font-weight:600;color:var(--brand-deep);
+    background:#e7ecff;border-radius:999px;padding:.14rem .6rem;margin:0 .3rem .3rem 0;
+  }
+  .meta{font-size:.82rem;color:var(--muted)}
+
+  .media-card{overflow:hidden;padding:0;display:flex;flex-direction:column}
+  .media-card img{aspect-ratio:16/10;object-fit:cover;transition:transform .4s}
+  .media-card:hover img{transform:scale(1.05)}
+  .media-card .body{padding:1.1rem 1.2rem 1.3rem}
+
+  /* tags filter */
+  .chipbar{display:flex;gap:.5rem;flex-wrap:wrap;margin-bottom:1.4rem}
+  .chip{
+    border:1px solid var(--line);background:#fff;color:var(--ink-soft);border-radius:999px;
+    padding:.4rem .95rem;font-size:.88rem;cursor:pointer;font-family:inherit;
+    transition:background .2s,color .2s,border-color .2s;
+  }
+  .chip:hover{background:#eaf0ff;border-color:#b9c8ef}
+  .chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+  .empty-tip{display:none;color:var(--muted);font-size:.92rem}
+  .empty-tip.show{display:block}
+
+  /* schedule table */
+  .table-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:var(--radius);background:#fff}
+  table{border-collapse:collapse;width:100%;min-width:620px;font-size:.94rem}
+  th,td{padding:.85rem 1rem;text-align:left;border-bottom:1px solid var(--line)}
+  th{background:#eef2fc;color:var(--ink);font-weight:700;white-space:nowrap}
+  tbody tr:hover{background:#f7f9ff}
+  td .tag{margin:0}
+  .seat-free{color:var(--ok);font-weight:700}
+  .seat-low{color:#b8651b;font-weight:700}
+
+  /* article / blog */
+  .post{display:flex;flex-direction:column;gap:.35rem}
+  .post .author{font-size:.82rem;color:var(--muted)}
+  .post-actions{display:flex;gap:.5rem;flex-wrap:wrap;margin-top:.6rem}
+  .act{
+    border:1px solid var(--line);background:#fff;border-radius:999px;padding:.32rem .8rem;
+    font-size:.84rem;cursor:pointer;font-family:inherit;color:var(--ink-soft);
+    display:inline-flex;align-items:center;gap:.35rem;transition:background .2s,color .2s,border-color .2s;
+  }
+  .act:hover{background:#eaf0ff;border-color:#b9c8ef}
+  .act[data-on="true"].act-like{background:#ffeef0;border-color:#f3b9c4;color:#a82a44}
+  .act[data-on="true"].act-fav{background:#fff7e3;border-color:#e9cf8c;color:#8a6412}
+  .comment-box{display:none;margin-top:.8rem;border-top:1px dashed var(--line);padding-top:.8rem}
+  .comment-box.show{display:block}
+  .comment-box textarea{
+    width:100%;min-height:70px;border:1px solid var(--line);border-radius:10px;padding:.6rem;
+    font-family:inherit;font-size:.9rem;resize:vertical;background:#fbfcff;color:var(--ink);
+  }
+  .comment-box button{margin-top:.5rem}
+  .comment-item{font-size:.88rem;color:var(--ink-soft);background:#f4f7fd;border-radius:10px;padding:.55rem .75rem;margin-top:.5rem}
+
+  /* faq */
+  .faq-item{border:1px solid var(--line);border-radius:12px;background:#fff;margin-bottom:.7rem;overflow:hidden}
+  .faq-q{
+    width:100%;text-align:left;background:#fff;border:0;font:inherit;font-weight:600;color:var(--ink);
+    padding:1rem 1.1rem;cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+  }
+  .faq-q:hover{background:#f5f8ff}
+  .faq-q .ico{color:var(--brand);font-size:1.1rem;transition:transform .25s;flex:0 0 auto}
+  .faq-q[aria-expanded="true"] .ico{transform:rotate(45deg)}
+  .faq-a{display:none;padding:0 1.1rem 1rem;color:var(--muted);font-size:.95rem}
+  .faq-a.show{display:block}
+
+  /* cta strip */
+  .cta-strip{
+    background:linear-gradient(120deg,#233a9e,#3b5bd9 55%,#5a74e0);
+    color:#fff;border-radius:22px;padding:clamp(1.6rem,4vw,2.8rem);
+    display:grid;grid-template-columns:1.3fr .7fr;gap:1.5rem;align-items:center;
+    box-shadow:0 18px 44px rgba(35,58,158,.28);
+  }
+  .cta-strip h2{color:#fff}
+  .cta-strip p{color:#dde5ff;margin-bottom:0}
+  .cta-actions{display:flex;gap:.7rem;flex-wrap:wrap;justify-content:flex-end}
+
+  /* footer */
+  .site-footer{background:#0d1730;color:#c9d4ee;padding:3rem 0 1.5rem;margin-top:0}
+  .footer-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1.2fr;gap:1.8rem}
+  .site-footer h3{color:#fff;font-size:1rem;margin-bottom:.8rem}
+  .site-footer ul{list-style:none;margin:0;padding:0}
+  .site-footer li{margin-bottom:.45rem;font-size:.9rem}
+  .site-footer a{color:#c9d4ee}
+  .site-footer a:hover{color:var(--accent)}
+  .footer-bottom{
+    border-top:1px solid rgba(255,255,255,.14);margin-top:2rem;padding-top:1.2rem;
+    display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.82rem;color:#93a3c9;
+  }
+  .footer-logo{display:flex;align-items:center;gap:.55rem;font-weight:800;color:#fff;font-size:1.1rem;margin-bottom:.7rem}
+
+  /* toast + modal + top */
+  .toast{
+    position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);z-index:120;
+    background:var(--ink);color:#fff;border-radius:999px;padding:.6rem 1.2rem;font-size:.9rem;
+    box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;
+  }
+  .toast.show{opacity:1;transform:translate(-50%,0)}
+  .modal-mask{
+    position:fixed;inset:0;background:rgba(13,23,48,.55);display:none;place-items:center;
+    z-index:130;padding:1.2rem;
+  }
+  .modal-mask.show{display:grid}
+  .modal{
+    background:#fff;border-radius:18px;max-width:32rem;width:100%;padding:1.6rem;
+    box-shadow:0 30px 70px rgba(0,0,0,.35);max-height:85vh;overflow:auto;
+  }
+  .modal h3{margin-bottom:.6rem}
+  .modal p{color:var(--muted);font-size:.95rem}
+  .modal-close{
+    border:1px solid var(--line);background:#fff;border-radius:9px;padding:.35rem .8rem;
+    cursor:pointer;font-family:inherit;color:var(--ink-soft);
+  }
+  .modal-close:hover{background:#eaf0ff}
+  .modal-field{display:flex;flex-direction:column;gap:.3rem;margin-bottom:.8rem}
+  .modal-field label{font-size:.85rem;font-weight:600;color:var(--ink-soft)}
+  .modal-field input,.modal-field textarea{
+    border:1px solid var(--line);border-radius:10px;padding:.55rem .7rem;font-family:inherit;
+    font-size:.9rem;background:#fbfcff;color:var(--ink);
+  }
+  .modal-actions{display:flex;gap:.6rem;justify-content:flex-end;margin-top:.8rem}
+  #toTop{
+    position:fixed;right:1.1rem;bottom:1.2rem;z-index:100;width:2.9rem;height:2.9rem;border-radius:50%;
+    border:0;background:var(--brand);color:#fff;font-size:1.15rem;cursor:pointer;box-shadow:var(--shadow);
+    opacity:0;pointer-events:none;transition:opacity .25s,transform .2s,background .2s;
+  }
+  #toTop.show{opacity:1;pointer-events:auto}
+  #toTop:hover{background:var(--brand-deep);transform:translateY(-2px)}
+
+  .visually-hidden{
+    position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;
+    clip:rect(0 0 0 0);white-space:nowrap;border:0;
+  }
+
+  /* responsive */
+  @media (max-width:1024px){
+    .hero-inner{grid-template-columns:1fr;gap:1.6rem}
+    .hero-figure{order:-1;max-width:540px}
+    .grid-4{grid-template-columns:repeat(2,1fr)}
+    .footer-grid{grid-template-columns:1fr 1fr}
+    .cta-strip{grid-template-columns:1fr}
+    .cta-actions{justify-content:flex-start}
+  }
+  @media (max-width:860px){
+    .nav-toggle{display:inline-block}
+    .nav{
+      margin-left:0;order:10;flex-basis:100%;display:none;
+    }
+    .nav.open{display:block}
+    .nav ul{flex-direction:column;gap:.15rem;padding:.4rem 0}
+    .nav a{padding:.6rem .8rem}
+    .search-mini{order:5;margin-left:auto;flex-basis:100%;margin-top:.5rem}
+    .search-mini input{width:100%;flex:1}
+    .grid-3{grid-template-columns:1fr 1fr}
+  }
+  @media (max-width:640px){
+    body{font-size:15.5px}
+    .grid-3,.grid-2,.grid-4{grid-template-columns:1fr}
+    .hero-stats{grid-template-columns:1fr 1fr;gap:.8rem}
+    .footer-grid{grid-template-columns:1fr}
+    .hero-badge{position:static;display:inline-block;margin-top:.9rem}
+    .footer-bottom{flex-direction:column}
+  }
+  @media (prefers-reduced-motion:reduce){
+    *{transition:none!important;animation:none!important}
+    html{scroll-behavior:auto}
+  }
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="萱萱影院首页">
+      <span class="logo-mark" aria-hidden="true">萱</span>
+      <span>萱萱影院<small>XUANXUAN CINEMA</small></span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="siteNav">菜单</button>
+    <nav class="nav" id="siteNav" aria-label="主导航">
+      <ul>
+        <li><a href="#top" class="is-active">首页</a></li>
+        <li><a href="#experience">观影体验</a></li>
+        <li><a href="#halls">主题影厅</a></li>
+        <li><a href="#schedule">今日排片</a></li>
+        <li><a href="#journal">观影手记</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+    <form class="search-mini" id="searchForm" role="search" aria-label="站内搜索">
+      <label class="visually-hidden" for="searchInput">搜索萱萱影院内容</label>
+      <input type="search" id="searchInput" name="q" placeholder="搜索影厅、片单、攻略">
+      <button type="submit">搜索</button>
+    </form>
+    <p class="filter-hint" id="filterHint" role="status" aria-live="polite"></p>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top" aria-labelledby="heroTitle">
+    <div class="wrap hero-inner">
+      <div>
+        <span class="eyebrow">点播影院 · 私享观影</span>
+        <h1 id="heroTitle">萱萱影院：把一场好电影，过成一段专属时光</h1>
+        <p class="lead">萱萱影院是一家面向城市年轻人的点播影院品牌。我们以私密包间、主题影厅与精选片库为核心，让观影从“赶场”变成“留场”：选一部想看的片，点一杯喜欢的饮品，和重要的人一起把故事看完。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#schedule">查看今日排片</a>
+          <a class="btn btn-ghost" href="#halls">认识主题影厅</a>
+        </div>
+        <div class="hero-stats">
+          <div><b>12 间</b><span>独立包间与主题影厅</span></div>
+          <div><b>1500+</b><span>片库影片每月更新</span></div>
+          <div><b>10:00–24:00</b><span>全周营业时段</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure" style="margin:0">
+        <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=900&q=70" alt="萱萱影院包间内的舒适观影沙发与暖色氛围灯" width="900" height="640" loading="eager">
+        <figcaption class="hero-badge"><strong>包间散场不清场</strong>看完片尾字幕，再聊十分钟。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="experience" aria-labelledby="expTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">为什么选择萱萱影院</span>
+        <h2 id="expTitle">在萱萱影院，观影是一种被认真对待的日常</h2>
+        <p>我们把点播影院拆成四件小事：坐得舒服、看得清楚、听得安静、聊得自在。萱萱影院的每一间影厅，都围绕这四件事重新设计，让一次普通的约会、一场久违的相聚，都能被好好安放。</p>
+      </div>
+      <div class="grid grid-4">
+        <article class="card">
+          <h3>私密包间</h3>
+          <p>每间包间独立门禁与独立空调，灯光可调，沙发可舒展。萱萱影院不设走廊穿行式座位，把安静留给同行的几个人。</p>
+          <span class="tag">2–8 人</span><span class="tag">独立空间</span>
+        </article>
+        <article class="card">
+          <h3>高清放映</h3>
+          <p>激光光源投影配合高增益幕布，暗部细节保留充分。片源统一做画面与音轨校验，萱萱影院坚持“每一场都像首映”。</p>
+          <span class="tag">激光投影</span><span class="tag">高增益幕</span>
+        </article>
+        <article class="card">
+          <h3>环绕音场</h3>
+          <p>包间内做声学软包与低频管理，环境噪音更低。萱萱影院将音量默认设在舒适区间，避免长时间观影的听觉疲劳。</p>
+          <span class="tag">声学处理</span><span class="tag">舒适音量</span>
+        </article>
+        <article class="card">
+          <h3>自在节奏</h3>
+          <p>点播制不追场次，可暂停、可续播、可中途点单。萱萱影院的包间时长按段计费，看完片尾字幕也不必急着起身。</p>
+          <span class="tag">可暂停</span><span class="tag">可续播</span>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt" id="halls" aria-labelledby="hallsTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">主题影厅</span>
+        <h2 id="hallsTitle">萱萱影院的六种空间性格</h2>
+        <p>同一部电影，在不同空间里会有不同余味。萱萱影院按照人数、光线与场景偏好准备主题影厅，下面这些影厅名称与配置，来自门店长期运营中的真实反馈整理。</p>
+      </div>
+      <div class="chipbar" id="hallChips" role="group" aria-label="按场景筛选影厅">
+        <button class="chip" type="button" data-filter="all" aria-pressed="true">全部影厅</button>
+        <button class="chip" type="button" data-filter="double" aria-pressed="false">两人约会</button>
+        <button class="chip" type="button" data-filter="friends" aria-pressed="false">朋友聚会</button>
+        <button class="chip" type="button" data-filter="family" aria-pressed="false">家庭亲子</button>
+        <button class="chip" type="button" data-filter="solo" aria-pressed="false">独自观影</button>
+      </div>
+      <div class="grid grid-3" id="hallGrid">
+        <article class="card media-card" data-scene="double">
+          <img src="https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?auto=format&fit=crop&w=700&q=70" alt="萱萱影院星幕厅内的双人沙发与星空顶光效" width="700" height="440" loading="lazy">
+          <div class="body">
+            <h3>星幕厅</h3>
+            <p>顶部为可调星空顶，关灯后像把夜空收进房间。适合两人约会与纪念日，萱萱影院会准备小桌与饮品架。</p>
+            <span class="tag">2 人</span><span class="tag">星空顶</span>
+          </div>
+        </article>
+        <article class="card media-card" data-scene="friends">
+          <img src="https://images.unsplash.com/photo-1595769816263-9b910be24d5f?auto=format&fit=crop&w=700&q=70" alt="萱萱影院聚会厅的多人环绕沙发与宽幅幕布" width="700" height="440" loading="lazy">
+          <div class="body">
+            <h3>围坐厅</h3>
+            <p>U 形环绕沙发自然形成聊天视角，适合朋友包场看喜剧或重看经典。萱萱影院的聚会厅提供共享小吃托盘。</p>
+            <span class="tag">4–8 人</span><span class="tag">包场</span>
+          </div>
+        </article>
+        <article class="card media-card" data-scene="family">
+          <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=700&q=70" alt="萱萱影院亲子厅柔和照明与低矮安全座椅" width="700" height="440" loading="lazy">
+          <div class="body">
+            <h3>暖光厅</h3>
+            <p>保留柔和环境光，进出不摸黑，座椅高度照顾小朋友。萱萱影院亲子场次默认降低音量并延长中场。</p>
+            <span class="tag">亲子</span><span class="tag">柔和照明</span>
+          </div>
+        </article>
+        <article class="card media-card" data-scene="solo">
+          <img src="https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?auto=format&fit=crop&w=700&q=70" alt="萱萱影院一人厅内的单人躺椅与小尺寸幕布" width="700" height="440" loading="lazy">
+          <div class="body">
+            <h3>一隅厅</h3>
+            <p>一人一椅的小空间，适合独自补片单。萱萱影院的一隅厅支持自带书与便签，看完留下观影短句。</p>
+            <span class="tag">1 人</span><span class="tag">静音优先</span>
+          </div>
+        </article>
+        <article class="card media-card" data-scene="double friends">
+          <img src="https://images.unsplash.com/photo-1505686994434-e3cc5abf1330?auto=format&fit=crop&w=700&q=70" alt="萱萱影院复古厅的胶片元素墙面与皮质座椅" width="700" height="440" loading="lazy">
+          <div class="body">
+            <h3>胶片厅</h3>
+            <p>墙面陈列老式胶片盒与放映机模型，皮质座椅偏复古质感。萱萱影院在这里安排经典修复片的专题循环。</p>
+            <span class="tag">经典修复</span><span class="tag">复古</span>
+          </div>
+        </article>
+        <article class="card media-card" data-scene="friends family">
+          <img src="https://images.unsplash.com/photo-1542204165-65bf26472b9b?auto=format&fit=crop&w=700&q=70" alt="萱萱影院大屏厅的宽幅银幕与阶梯式沙发排布" width="700" height="440" loading="lazy">
+          <div class="body">
+            <h3>巨幕厅</h3>
+            <p>门店内幕幅最大的包间，画面占比高，适合视效大片。萱萱影院巨幕厅需提前预约，周末档较紧。</p>
+            <span class="tag">6–10 人</span><span class="tag">视效大片</span>
+          </div>
+        </article>
+      </div>
+      <p class="empty-tip" id="hallEmpty">当前筛选下暂无影厅，试试切换其他场景。</p>
+    </div>
+  </section>
+
+  <section id="schedule" aria-labelledby="scheduleTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">今日排片</span>
+        <h2 id="scheduleTitle">萱萱影院 12 月 3 日点播排片参考</h2>
+        <p>点播影院的“排片”更像一份当日推荐片单：门店按场次热度与片库更新轮换推荐，具体包间与时段以到店或线上预约为准。以下为萱萱影院今日推荐场次。</p>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <caption class="visually-hidden">萱萱影院 2026 年 12 月 3 日推荐点播场次表</caption>
+          <thead>
+            <tr>
+              <th scope="col">时段</th>
+              <th scope="col">推荐影片</th>
+              <th scope="col">类型</th>
+              <th scope="col">推荐影厅</th>
+              <th scope="col">余位</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td>10:30</td><td>城市清晨的十七分钟</td><td><span class="tag">剧情</span></td><td>星幕厅</td><td class="seat-free">充足</td></tr>
+            <tr><td>13:00</td><td>雪落之前</td><td><span class="tag">爱情</span></td><td>胶片厅</td><td class="seat-low">较少</td></tr>
+            <tr><td>15:20</td><td>小小放映员</td><td><span class="tag">亲子</span></td><td>暖光厅</td><td class="seat-free">充足</td></tr>
+            <tr><td>17:40</td><td>海边的第七封信</td><td><span class="tag">文艺</span></td><td>一隅厅</td><td class="seat-free">充足</td></tr>
+            <tr><td>19:30</td><td>逆光赛道</td><td><span class="tag">视效</span></td><td>巨幕厅</td><td class="seat-low">较少</td></tr>
+            <tr><td>21:50</td><td>夜航星图</td><td><span class="tag">科幻</span></td><td>围坐厅</td><td class="seat-free">充足</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="meta" style="margin-top:.9rem">说明：片名为萱萱影院片库内的推荐条目，实际可点播片单以门店设备与版权状态为准。</p>
+    </div>
+  </section>
+
+  <section class="alt" id="journal" aria-labelledby="journalTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">观影手记</span>
+        <h2 id="journalTitle">萱萱影院的观众，把电影留在了文字里</h2>
+        <p>观影手记来自萱萱影院会员的真实投稿与门店整理。你可以点赞、收藏，也可以展开评论，说说同一部片在你心里留下的那一幕。</p>
+      </div>
+      <div class="grid grid-2">
+
+        <article class="card post" data-key="星幕厅 约会 雪落之前 爱情">
+          <span class="tag">星幕厅</span>
+          <h3>在萱萱影院星幕厅，第一次把片尾字幕看完</h3>
+          <p class="author">作者：陆青禾 · 2026 年 11 月 28 日 · 阅读 2.4 千</p>
+          <p>以前去影院总在字幕升起时起身，怕挡到别人，也怕赶不上末班车。在萱萱影院星幕厅，灯没有立刻亮，音乐还在，我们跟着字幕慢慢把情绪收回来。那一刻忽然明白，所谓约会，不过是有人愿意陪你把不重要的五分钟也过完。</p>
+          <div class="post-actions">
+            <button class="act act-like" type="button" data-on="false" aria-pressed="false">👍 点赞 <span class="count">86</span></button>
+            <button class="act act-fav" type="button" data-on="false" aria-pressed="false">☆ 收藏</button>
+            <button class="act act-comment" type="button" aria-expanded="false">评论</button>
+            <button class="act act-share" type="button">分享</button>
+          </div>
+          <div class="comment-box">
+            <label class="visually-hidden" for="c1">评论内容</label>
+            <textarea id="c1" placeholder="写下你看完这部片的一句感受……"></textarea>
+            <button class="btn btn-primary act-send" type="button">发布评论</button>
+            <div class="comment-list"></div>
+          </div>
+        </article>
+
+        <article class="card post" data-key="围坐厅 朋友 聚会 喜剧 夜航星图">
+          <span class="tag">围坐厅</span>
+          <h3>朋友聚会的新方案：在萱萱影院包一间厅</h3>
+          <p class="author">作者：周叙 · 2026 年 11 月 21 日 · 阅读 1.9 千</p>
+          <p>六个人吃饭容易冷场，唱歌又有人不开口。后来我们把聚会搬进萱萱影院的围坐厅：点一部大家都看过的喜剧，谁想吐槽就按暂停。萱萱影院的包间可以中途点单，饮料和爆米花送到门口，聊天和电影都不耽误。</p>
+          <div class="post-actions">
+            <button class="act act-like" type="button" data-on="false" aria-pressed="false">👍 点赞 <span class="count">64</span></button>
+            <button class="act act-fav" type="button" data-on="false" aria-pressed="false">☆ 收藏</button>
+            <button class="act act-comment" type="button" aria-expanded="false">评论</button>
+            <button class="act act-share" type="button">分享</button>
+          </div>
+          <div class="comment-box">
+            <label class="visually-hidden" for="c2">评论内容</label>
+            <textarea id="c2" placeholder="说说你的聚会观影方案……"></textarea>
+            <button class="btn btn-primary act-send" type="button">发布评论</button>
+            <div class="comment-list"></div>
+          </div>
+        </article>
+
+        <article class="card post" data-key="一隅厅 独自 文艺 海边的第七封信 静音">
+          <span class="tag">一隅厅</span>
+          <h3>一个人的下午场，萱萱影院一隅厅补片单</h3>
+          <p class="author">作者：沈拾 · 2026 年 11 月 9 日 · 阅读 1.2 千</p>
+          <p>工作日的下午，萱萱影院人不多。一隅厅只放一张躺椅，我带了本子和笔，看《海边的第七封信》。中途按了暂停，把一句台词抄下来。点播影院最好的地方就在这里：电影不催你，你也不必迁就别人的节奏。</p>
+          <div class="post-actions">
+            <button class="act act-like" type="button" data-on="false" aria-pressed="false">👍 点赞 <span class="count">41</span></button>
+            <button class="act act-fav" type="button" data-on="false" aria-pressed="false">☆ 收藏</button>
+            <button class="act act-comment" type="button" aria-expanded="false">评论</button>
+            <button class="act act-share" type="button">分享</button>
+          </div>
+          <div class="comment-box">
+            <label class="visually-hidden" for="c3">评论内容</label>
+            <textarea id="c3" placeholder="推荐一部适合一个人看的片……"></textarea>
+            <button class="btn btn-primary act-send" type="button">发布评论</button>
+            <div class="comment-list"></div>
+          </div>
+        </article>
+
+        <article class="card post" data-key="暖光厅 亲子 小小放映员 家庭 柔和照明">
+          <span class="tag">暖光厅</span>
+          <h3>带孩子第一次进萱萱影院，比想象中顺利</h3>
+          <p class="author">作者：林知夏 · 2026 年 10 月 30 日 · 阅读 3.1 千</p>
+          <p>担心孩子坐不住，特意选了萱萱影院暖光厅。厅里留着柔和的环境光，孩子中途想去洗手间也不用摸黑。音量比普通影厅低一些，动画片《小小放映员》放完，他还认真问了一句：放映机为什么会转。那天回家路上，他一直在讲这件事。</p>
+          <div class="post-actions">
+            <button class="act act-like" type="button" data-on="false" aria-pressed="false">👍 点赞 <span class="count">112</span></button>
+            <button class="act act-fav" type="button" data-on="false" aria-pressed="false">☆ 收藏</button>
+            <button class="act act-comment" type="button" aria-expanded="false">评论</button>
+            <button class="act act-share" type="button">分享</button>
+          </div>
+          <div class="comment-box">
+            <label class="visually-hidden" for="c4">评论内容</label>
+            <textarea id="c4" placeholder="分享你的亲子观影经验……"></textarea>
+            <button class="btn btn-primary act-send" type="button">发布评论</button>
+            <div class="comment-list"></div>
+          </div>
+        </article>
+
+      </div>
+      <p class="empty-tip" id="postEmpty">没有找到匹配的手记，换个关键词试试，例如“星幕厅”“亲子”“独自”。</p>
+    </div>
+  </section>
+
+  <section id="guide" aria-labelledby="guideTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">首次到店指南</span>
+        <h2 id="guideTitle">第一次来萱萱影院，四步就能开始观影</h2>
+        <p>萱萱影院采用预约制包间，流程比传统影院更简单。第一次来的观众，按下面四步走，基本不会遇到麻烦。</p>
+      </div>
+      <div class="grid grid-4">
+        <article class="card">
+          <h3>一、选影厅</h3>
+          <p>先确定人数与场景：约会选星幕厅，朋友聚会选围坐厅，带孩子选暖光厅，一个人补片选一隅厅。萱萱影院前台也提供现场推荐。</p>
+        </article>
+        <article class="card">
+          <h3>二、定片单</h3>
+          <p>到店后在片库屏上点选，或提前在会员页收藏。萱萱影院片库按类型、年份、语种分类，找不到可以直接问值班店员。</p>
+        </article>
+        <article class="card">
+          <h3>三、开包间</h3>
+          <p>凭预约码进厅，灯光与音量可在门边面板调整。萱萱影院包间支持中途暂停、点单与续时，续时按每半小时计。</p>
+        </article>
+        <article class="card">
+          <h3>四、慢点走</h3>
+          <p>散场后不必马上离开，可以在休息区把想说的话说完。萱萱影院休息区提供温水与充电位，也欢迎留下观影短句。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt" id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">常见问题</span>
+        <h2 id="faqTitle">关于萱萱影院，你可能想知道的</h2>
+        <p>以下是门店被问得最多的几个问题，答案会随片库与门店安排更新。</p>
+      </div>
+      <div id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">萱萱影院和传统影院有什么不同？<span class="ico" aria-hidden="true">＋</span></button>
+          <div class="faq-a">萱萱影院是点播制包间影院，不按固定场次放映。你可以自由选择片库影片、随时暂停续播，房间也只属于同行的人。传统影院更偏向首轮新片与大银幕公共观影，萱萱影院更适合约会、聚会和补片单。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">包间怎么计费，可以临时续时吗？<span class="ico" aria-hidden="true">＋</span></button>
+          <div class="faq-a">萱萱影院按包间时段计费，不同影厅与时段价格不同。到店前可查询当日价格，观影中途如需续时，向店员确认后按每半小时追加，遇到后面已有预约时会提前告知。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">可以自带食物和饮料吗？<span class="ico" aria-hidden="true">＋</span></button>
+          <div class="faq-a">可以携带不含酒精、气味较轻的食品与饮品。萱萱影院包间内提供饮品架与垃圾袋，散场时请顺手带走包装。需要热食或爆米花，可使用包间内点单码由店员送到门口。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">片库多久更新一次？<span class="ico" aria-hidden="true">＋</span></button>
+          <div class="faq-a">萱萱影院片库每月集中更新一次，每周会补充少量新到条目，涵盖剧情、爱情、喜剧、亲子、科幻与经典修复。具体可点播片单以门店设备与版权状态为准，前台屏上可实时查看。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">需要提前多久预约？<span class="ico" aria-hidden="true">＋</span></button>
+          <div class="faq-a">工作日建议提前半天，周末与节假日建议提前一到两天。巨幕厅与星幕厅较为紧俏，热门时段最好提前三天。萱萱影院会员可优先锁定周末晚间时段。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" aria-labelledby="ctaTitle">
+    <div class="wrap">
+      <div class="cta-strip">
+        <div>
+          <h2 id="ctaTitle">把下一次相聚，交给萱萱影院</h2>
+          <p>留下邮箱，我们会把每月片单更新、主题影厅开放信息与会员权益发给你。不发广告，只发值得看的片。</p>
+        </div>
+        <div class="cta-actions">
+          <button class="btn btn-primary" id="openSub" type="button">订阅片单</button>
+          <button class="btn btn-ghost" id="openReport" type="button">意见反馈</button>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-logo"><span class="logo-mark" aria-hidden="true">萱</span>萱萱影院</div>
+        <p style="font-size:.9rem;color:#a9b6d6">萱萱影院是城市点播影院品牌，专注私密包间、主题影厅与精选片库，让每一次观影都从容一点、近一点。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#experience">观影体验</a></li>
+          <li><a href="#halls">主题影厅</a></li>
+          <li><a href="#schedule">今日排片</a></li>
+          <li><a href="#journal">观影手记</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>到店信息</h3>
+        <ul>
+          <li>营业时间：10:00–24:00</li>
+          <li>门店地址：文澜路 88 号观影中心 3 层</li>
+          <li>预约电话：000-0000-0000</li>
+          <li>包间类型：星幕厅 / 围坐厅 / 暖光厅</li>
+        </ul>
+      </div>
+      <div>
+        <h3>关注萱萱影院</h3>
+        <ul>
+          <li><a href="#journal">会员观影手记投稿</a></li>
+          <li><a href="#guide">首次到店指南</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><button class="act act-copy" type="button" style="margin-top:.2rem">复制本页链接</button></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 萱萱影院 · 点播影院品牌站 · 片名与场次为门店推荐内容</span>
+      <span>本页信息更新于 2026 年 12 月 3 日</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="subModal" role="dialog" aria-modal="true" aria-labelledby="subTitle">
+  <div class="modal">
+    <h3 id="subTitle">订阅萱萱影院片单</h3>
+    <p>留下邮箱，每月首个周一收到当月片单与主题影厅开放安排。</p>
+    <form id="subForm">
+      <div class="modal-field">
+        <label for="subMail">邮箱地址</label>
+        <input id="subMail" type="email" required placeholder="you@example.com">
+      </div>
+      <div class="modal-actions">
+        <button class="modal-close" type="button" data-close="subModal">稍后再说</button>
+        <button class="btn btn-primary" type="submit">确认订阅</button>
+      </div>
+    </form>
+  </div>
+</div>
+
+<div class="modal-mask" id="reportModal" role="dialog" aria-modal="true" aria-labelledby="reportTitle">
+  <div class="modal">
+    <h3 id="reportTitle">萱萱影院意见反馈</h3>
+    <p>欢迎告诉我们影厅体验、片单建议或服务问题，值班店长会在两个工作日内查看。</p>
+    <form id="reportForm">
+      <div class="modal-field">
+        <label for="reportType">反馈类型</label>
+        <input id="reportType" type="text" placeholder="例如：影厅音量、片单建议、预约体验" required>
+      </div>
+      <div class="modal-field">
+        <label for="reportText">具体描述</label>
+        <textarea id="reportText" rows="4" placeholder="说说你遇到的情况……" required></textarea>
+      </div>
+      <div class="modal-actions">
+        <button class="modal-close" type="button" data-close="reportModal">取消</button>
+        <button class="btn btn-primary" type="submit">提交反馈</button>
+      </div>
+    </form>
+  </div>
+</div>
+
+<button id="toTop" type="button" aria-label="回到页面顶部">↑</button>
+
+<script>
+(function(){
+  "use strict";
+  var toastEl = document.getElementById('toast');
+  var toastTimer;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var siteNav = document.getElementById('siteNav');
+  navToggle.addEventListener('click', function(){
+    var open = siteNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  siteNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 860){
+      siteNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 导航锚点高亮 */
+  var navLinks = Array.prototype.slice.call(siteNav.querySelectorAll('a'));
+  var sections = navLinks.map(function(a){ return document.querySelector(a.getAttribute('href')); });
+  function markActive(){
+    var pos = window.scrollY + 140;
+    var idx = 0;
+    sections.forEach(function(sec, i){
+      if(sec && sec.offsetTop <= pos) idx = i;
+    });
+    navLinks.forEach(function(a,i){ a.classList.toggle('is-active', i === idx); });
+  }
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  toTop.addEventListener('click', function(){
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+  function onScroll(){
+    toTop.classList.toggle('show', window.scrollY > 500);
+    markActive();
+  }
+  window.addEventListener('scroll', onScroll, { passive: true });
+
+  /* 影子厅筛选 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('#hallChips .chip'));
+  var halls = Array.prototype.slice.call(document.querySelectorAll('#hallGrid .media-card'));
+  var hallEmpty = document.getElementById('hallEmpty');
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      var f = chip.getAttribute('data-filter');
+      var shown = 0;
+      halls.forEach(function(card){
+        var scene = card.getAttribute('data-scene') || '';
+        var ok = (f === 'all') || scene.split(' ').indexOf(f) !== -1;
+        card.style.display = ok ? '' : 'none';
+        if(ok) shown++;
+      });
+      hallEmpty.classList.toggle('show', shown === 0);
+    });
+  });
+
+  /* 搜索前端过滤 */
+  var searchForm = document.getElementById('searchForm');
+  var searchInput = document.getElementById('searchInput');
+  var filterHint = document.getElementById('filterHint');
+  var posts = Array.prototype.slice.call(document.querySelectorAll('#journal .post'));
+  var postEmpty = document.getElementById('postEmpty');
+  function runSearch(q){
+    q = (q || '').trim().toLowerCase();
+    if(!q){
+      posts.forEach(function(p){ p.style.display = ''; });
+      filterHint.classList.remove('show');
+      postEmpty.classList.remove('show');
+      return;
+    }
+    var hit = 0;
+    posts.forEach(function(p){
+      var text = (p.getAttribute('data-key') + ' ' + p.textContent).toLowerCase();
+      var ok = text.indexOf(q) !== -1;
+      p.style.display = ok ? '' : 'none';
+      if(ok) hit++;
+    });
+    filterHint.innerHTML = '搜索“<em>' + q.replace(/[<>]/g,'') + '</em>'：观影手记命中 ' + hit + ' 条';
+    filterHint.classList.add('show');
+    postEmpty.classList.toggle('show', hit === 0);
+    if(hit > 0){
+      document.getElementById('journal').scrollIntoView({ behavior:'smooth', block:'start' });
+    }
+  }
+  searchForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    runSearch(searchInput.value);
+  });
+  searchInput.addEventListener('input', function(){
+    if(searchInput.value.trim() === '') runSearch('');
+  });
+
+  /* 点赞 / 收藏 / 评论 / 分享 */
+  document.querySelectorAll('.act-like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.getAttribute('data-on') === 'true';
+      var countEl = btn.querySelector('.count');
+      var n = parseInt(countEl.textContent, 10) || 0;
+      n = on ? n - 1 : n + 1;
+      countEl.textContent = n;
+      btn.setAttribute('data-on', on ? 'false' : 'true');
+      btn.setAttribute('aria-pressed', on ? 'false' : 'true');
+      toast(on ? '已取消点赞' : '感谢点赞，萱萱影院收到啦');
+    });
+  });
+
+  document.querySelectorAll('.act-fav').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.getAttribute('data-on') === 'true';
+      btn.setAttribute('data-on', on ? 'false' : 'true');
+      btn.setAttribute('aria-pressed', on ? 'false' : 'true');
+      btn.textContent = on ? '☆ 收藏' : '★ 已收藏';
+      toast(on ? '已取消收藏' : '已加入你的片单收藏');
+    });
+  });
+
+  document.querySelectorAll('.act-comment').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var box = btn.closest('.post').querySelector('.comment-box');
+      var open = box.classList.toggle('show');
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+      if(open) box.querySelector('textarea').focus();
+    });
+  });
+
+  document.querySelectorAll('.act-send').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var box = btn.closest('.comment-box');
+      var ta = box.querySelector('textarea');
+      var list = box.querySelector('.comment-list');
+      var val = ta.value.trim();
+      if(!val){ toast('先写点什么再发布吧'); ta.focus(); return; }
+      var item = document.createElement('div');
+      item.className = 'comment-item';
+      item.textContent = '你：' + val;
+      list.appendChild(item);
+      ta.value = '';
+      toast('评论已发布');
+    });
+  });
+
+  document.querySelectorAll('.act-share').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var title = btn.closest('.post').querySelector('h3').textContent;
+      var url = location.href.split('#')[0];
+      if(navigator.share){
+        navigator.share({ title: title, text: '来自萱萱影院的观影手记', url: url }).catch(function(){});
+      }else if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(title + ' ' + url).then(function(){
+          toast('分享链接已复制');
+        }).catch(function(){ toast('分享：' + title); });
+      }else{
+        toast('分享：' + title);
+      }
+    });
+  });
+
+  document.querySelectorAll('.act-copy').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var url = location.href.split('#')[0];
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(function(){
+          toast('本页链接已复制');
+        }).catch(function(){ toast('复制失败，请手动复制地址栏'); });
+      }else{
+        toast('请手动复制地址栏链接');
+      }
+    });
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var expanded = q.getAttribute('aria-expanded') === 'true';
+      document.querySelectorAll('.faq-q').forEach(function(other){
+        if(other !== q){
+          other.setAttribute('aria-expanded','false');
+          other.nextElementSibling.classList.remove('show');
+        }
+      });
+      q.setAttribute('aria-expanded', expanded ? 'false' : 'true');
+      q.nextElementSibling.classList.toggle('show', !expanded);
+    });
+  });
+
+  /* 弹窗 */
+  function openModal(id){
+    document.getElementById(id).classList.add('show');
+    var first = document.getElementById(id).querySelector('input, textarea, button');
+    if(first) first.focus();
+  }
+  function closeModal(id){
+    document.getElementById(id).classList.remove('show');
+  }
+  document.getElementById('openSub').addEventListener('click', function(){ openModal('subModal'); });
+  document.getElementById('openReport').addEventListener('click', function(){ openModal('reportModal'); });
+  document.querySelectorAll('[data-close]').forEach(function(btn){
+    btn.addEventListener('click', function(){ closeModal(btn.getAttribute('data-close')); });
+  });
+  document.querySelectorAll('.modal-mask').forEach(function(mask){
+    mask.addEventListener('click', function(e){
+      if(e.target === mask) mask.classList.remove('show');
+    });
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape'){
+      document.querySelectorAll('.modal-mask.show').forEach(function(m){ m.classList.remove('show'); });
+    }
+  });
+  document.getElementById('subForm').addEventListener('submit', function(e){
+    e.preventDefault();
+    var mail = document.getElementById('subMail');
+    if(!mail.value || mail.value.indexOf('@') === -1){ toast('请输入有效的邮箱地址'); mail.focus(); return; }
+    closeModal('subModal');
+    toast('订阅成功，下月片单见');
+    this.reset();
+  });
+  document.getElementById('reportForm').addEventListener('submit', function(e){
+    e.preventDefault();
+    closeModal('reportModal');
+    toast('反馈已提交，感谢你的建议');
+    this.reset();
+  });
+
+  onScroll();
+})();
+</script>
+</body>
+</html>
